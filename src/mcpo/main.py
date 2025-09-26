@@ -995,3 +995,5 @@ async def run(
         if config_watcher:
             config_watcher.stop()
         logger.info("Server shutdown complete")
+
+# Code optimized
